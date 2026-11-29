@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "primary": "point_arrival_selected",
+  "primary_reason": "Frozen family parameters from development; choose family on reused historical validation: lowest cost and highest fill among Stage 1 and Stage 2 selected families in both demand scenarios. Prefer simpler rule. No additional tuning.",
+  "comparators": ["official_style_fixed", "stage1_selected", "net_quantile_selected", "expected_arrival_selected"],
+  "warmup_weeks": [4, 8, 12],
+  "stress_multipliers": [0, 1, 2],
+  "shortage_cost_eur": [0.5, 1.0, 2.0],
+  "holding_cost_eur": 0.2,
+  "lead_time_weeks": [1, 3],
+  "selection_uses_historical_validation": true,
+  "final_evaluation": "No final data read by stage 3. Freeze code hashes and candidate before stage 4. No re-selection on official episode."
+}

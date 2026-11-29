@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "baseline_protocol_sha256": "71ac9eacdbbfa54008ea98a4db1d132008c098d487db07cee82cb2b27c17fe26",
+  "baseline_code_sha256": "ae806edf8841360971c0f513e9464f6ce1ad820d3415e7f39b7be78ffd39f274",
+  "forecast_methods": [{"method":"seasonal_masked","window":13},{"method":"masked_mean","window":26}],
+  "residual_origins": 52,
+  "arrival_target_multipliers": [1,1.5,2],
+  "net_demand_quantiles": [0.65,0.75,0.8333333333333334,0.9],
+  "selection": "Minimize observed-sales development cost independently for each policy family and overall; ties by canonical candidate name. Compare frozen winners on historical validation and stress scenario; historical validation is reused diagnostic, not a fresh holdout.",
+  "final_episode": "No evaluation data accessed. Do not optimize using official replay outcomes."
+}

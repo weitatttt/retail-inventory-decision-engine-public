@@ -1,0 +1,95 @@
+{
+  "version": "1.0",
+  "history_hashes": {
+    "sales.csv": "97093dbe57e93d07a4d29ab274ba243d205d501df90815063e1d09cf053d1055",
+    "in_stock.csv": "0abab4dc7f83a16adbfadd50683298371894b1ae492540ffa6f36f4077ffc352",
+    "master.csv": "10d17db1ba2eab191ea3cef448768ceecdce79cd5cee2107bc8d0cb91f6cfb78"
+  },
+  "episodes": [
+    {
+      "id": "E1",
+      "split": "development",
+      "warmup_start": "2022-06-13",
+      "episode_start": "2022-08-08",
+      "episode_end": "2022-09-26"
+    },
+    {
+      "id": "E2",
+      "split": "development",
+      "warmup_start": "2022-10-03",
+      "episode_start": "2022-11-28",
+      "episode_end": "2023-01-16"
+    },
+    {
+      "id": "E3",
+      "split": "development",
+      "warmup_start": "2023-01-23",
+      "episode_start": "2023-03-20",
+      "episode_end": "2023-05-08"
+    },
+    {
+      "id": "E4",
+      "split": "validation",
+      "warmup_start": "2023-05-15",
+      "episode_start": "2023-07-10",
+      "episode_end": "2023-08-28"
+    },
+    {
+      "id": "E5",
+      "split": "validation",
+      "warmup_start": "2023-09-04",
+      "episode_start": "2023-10-30",
+      "episode_end": "2023-12-18"
+    },
+    {
+      "id": "E6",
+      "split": "validation",
+      "warmup_start": "2023-12-25",
+      "episode_start": "2024-02-19",
+      "episode_end": "2024-04-08"
+    }
+  ],
+  "warmup": {
+    "weeks": 8,
+    "method": "raw_mean",
+    "window": 13,
+    "coverage": 3
+  },
+  "hold_ticks": 1,
+  "shortage_ticks": 5,
+  "grid": {
+    "windows": [
+      4,
+      13,
+      26
+    ],
+    "coverage": [
+      2.5,
+      3,
+      3.5,
+      4,
+      4.5,
+      5
+    ],
+    "methods": [
+      "raw_mean",
+      "masked_mean",
+      "seasonal_masked"
+    ],
+    "seasonal_naive_lag": 52,
+    "seasonal_naive_coverage": [
+      2.5,
+      3,
+      3.5,
+      4,
+      4.5,
+      5
+    ]
+  },
+  "selection": "lowest summed development cost ticks per family; ties by smaller coverage then smaller window",
+  "scenarios": [
+    "observed_sales",
+    "masked_trailing_mean_proxy"
+  ],
+  "final_episode": "Excluded from all stage 1 reads"
+}

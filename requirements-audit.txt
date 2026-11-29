@@ -1,0 +1,2 @@
+# No third-party packages. Python >= 3.10 required for stage 0A.
+# Official replay dependencies will be pinned after source and environment inspection.

@@ -1,0 +1,13 @@
+{
+  "status": "DRAFT_UNTIL_OFFICIAL_CODE_REVIEW",
+  "decision_weeks": [1,2,3,4,5,6],
+  "scored_weeks": [3,4,5,6,7,8],
+  "lead_time_weeks_from_start_of_order_week": 2,
+  "holding_eur_per_ending_unit": 0.2,
+  "shortage_eur_per_lost_sale": 1.0,
+  "published_benchmark_eur_rounded": 4334,
+  "published_unscored_weeks_total_eur": 913.8,
+  "historical_validation_dates": null,
+  "final_replay": "retrospective held-out replay; do not use for selection",
+  "redistribution": "unverified; private only"
+}
